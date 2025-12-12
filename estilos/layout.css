@@ -1,0 +1,39 @@
+#app{
+    display: grid;
+    /* definindo as colunas do main e aside*/
+    grid-template-columns: 51.25% 48.75%;
+    height: 100vh;
+
+    /* pra nao deixa ter rolaguem */
+    overflow: hidden;
+}
+main{
+    /* aqui tou definindo main da tela */
+
+    /* esse overflow auto e pra deixa a tela rolar mas so na parte do main */
+    overflow: auto;
+    /* o 4rem e como se fosse 64px/aqui e os padding das laterais */
+    padding: 4rem;
+
+
+    & .main-container{
+        /* definindo a largura maxima do main-container */
+        max-width: 33rem;
+        /* aqui esta jogando ele pra esquerda */
+        margin-left: auto;
+    }
+
+}
+aside{
+    /* aqui tou definindo  aside da tela */
+    background-color: var(--surface-secondary);
+    padding: 4rem;
+
+
+    & .aside-container {
+          /* definindo a largura maxima do aside-container */
+        max-width: 33rem;
+        
+    }
+
+}

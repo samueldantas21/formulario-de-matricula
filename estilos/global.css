@@ -1,3 +1,9 @@
+
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
 :root{
 
     /* brand */
@@ -50,5 +56,6 @@
     --h4:bold 16px/120% var(--font-family);
 }
 body{
-    
+    /* pra nao ter rolaguem */
+    overflow: hidden;
 }
