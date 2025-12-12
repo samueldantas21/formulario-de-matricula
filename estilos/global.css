@@ -1,0 +1,54 @@
+:root{
+
+    /* brand */
+    --brand-light:#F67841;
+    --brand-mid:#F3541C;
+    --brand-dark:#E43A12;
+
+    /* cores textos */
+
+    --text-primary:#292524;
+    --text-secondary:#57534E;
+    --text-tertiary:#8F8881;
+    --text-highlight:#E43A12;
+
+
+    /* cores da surface*/
+
+    --surface-primary:#FFFFFF;
+    --surface-secondary:#FEE7D6;
+    --surface-disabled:#E7E5E4;
+
+
+    /* cores stroke */
+
+    --stroke-default: #D6D3D1;
+    --stroke-highlight: #F3541C;
+
+    /* cores semanticas */
+
+    --semantic-erro:#DC2626;
+
+    /* cores supporting */
+    --cor-orange:#F9A474;
+    --cor-yellow:#FEDF6F;
+    --cor-green:#C7D78D;
+    --cor-blue:#B8CEDC;
+    --cor-violet:#C3B2E7;
+    --cor-pink:#F682A5;
+
+
+    /* text */
+
+    --font-family: "Poppins", sans-serif;
+    /* o 1rem no text basicamento vai deixa a font ser escolhida pelo usuario,nao se deifine fonte de site,sempre usa o 1rem pq ele vai vai defini o tamnho das letras q o usuario escolher valor da font tipo 16px 20px 30px  oq o usuario escolher vai altera o tamanho da font */
+    --text:400 1rem/1.5 var(--font-family);
+    --text-sm:400 0.875rem/1.4;
+    --h1:bold 32px/120% var(--font-family);
+    --h2:bold 24px/120% var(--font-family);
+    --h3:bold 20px/120% var(--font-family);
+    --h4:bold 16px/120% var(--font-family);
+}
+body{
+    
+}
