@@ -1,0 +1,45 @@
+/* estilizando a parte de textarea */
+.dropzone{
+    border: 1px dashed var(--stroke-default);
+    border-radius: .25rem;
+
+    display: grid;
+    justify-items: center;
+    gap: .5rem;
+
+    text-align: center;
+    padding: 1.75rem 1rem;
+
+    position: relative;
+
+    & input{
+        /* se lembra de quando for fazer absolute dentro de uma caixa tem q deixa uma parte em relative */
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        inset: 0;
+        /* pra sumir com oq ja vem de padrao mas fica funcinando  */
+        opacity: 0;
+    }
+    & p{
+        color: #A8A29E;
+    }
+    /* o has e pra se o input tiver em foco ele aplicar as coisas abaixo em cada input q vc passa o mause */
+    &:hover,&:has(input:focus){
+        
+        border-color: var(--stroke-highlight);
+        /* pra quadno clicar fazer tipo uma elevacao */
+        border-width: 2px;
+        background-color: var(--surface-secondary);
+
+        & p {
+            color:var(--text-tertiary);
+        }
+        /* colocando a cor da imaguen usando o svg no html */
+        & svg path{
+            stroke: var(--stroke-highlight);
+        }
+       
+    }
+
+}

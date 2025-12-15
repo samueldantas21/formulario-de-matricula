@@ -1,4 +1,4 @@
-
+@import url(droparea.css);
 /* definindo os intens abaixo como se fosse definindo as varias veis no global  */
 input,textarea,select{
     /* appearance tirando as setinhas q estava dentro do select */
@@ -26,7 +26,10 @@ label{
 
 input:focus,
 select:focus,
-textarea:focus{
+textarea:focus,
+input[type="date"]:focus-within
+/* pra fazer se alguns elemento do iput date esta em foco ele aplicar */
+{
     /* outline serve pra fazer tipo um contorno */
     outline: .25rem solid var(--surface-secondary);
     border: .125rem solid var(--stroke-highlight);
