@@ -19,21 +19,101 @@
     <!-- comeco pra dividir as tela pra um rolar e outro nao -->
     <div id="app">
         <main>
-            <div class="main-container">Lorem ipsum dolor sit amet . Os operadores gráficos e tipográficos sabem disso bem, na realidade, todas as profissões que lidam com o universo da comunicação têm um relacionamento estável com essas palavras, mas o que é? Lorem ipsum é um texto fofo sem qualquer sentido. Qual meu IP
+            <div class="main-container">
+                <!-- primeria parte -->
+                <div class="back">
+                    <img src="icones/iconessecindarios/arrow-left-02.png" alt="">
+                    <span>Voltar</span>
+                </div>
+                <h1>Formulário de matrícula</h1>
+                <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
 
-É uma seqüência de palavras latinas que, como estão posicionadas, não formem frases com um sentido completo, mas dão vida a um texto de teste útil para preencher espaços que irão Posteriormente serão ocupados a partir de textos ad hoc compostos por profissionais de comunicação.
+                <!-- criando a indentificaçao da crianca -->
+                <!-- sempre q tiver um file tem q ter o ectype multipart/form-data,-->
+                 <!-- O enctype="multipart/form-data" serve para permitir o envio de arquivos e dados “quebrados em partes” em um formulário HTML. -->
+                <!--O method="post" serve para enviar dados de um formulário para o servidor de forma mais segura e sem aparecer na URL. -->
+                <form method="post" enctype="multipart/form-data">
+                    <fieldset class="child-info">
+                        <legend>informacão da criança</legend>
 
-É certamente o texto de marcador de posição mais famoso , mesmo que existam diferentes versões distinguíveis da ordem em que as palavras latinas são repetidas.
 
-Lorem ipsum contém as tipos de letra mais em uso, um aspecto que permite que você tenha uma visão geral da renderização do texto em termos de escolha da fonte e tamanho da fonte .
+                        <div class="input-wrapper">
+                            <!-- esse label esta ligado ao input quando aperta no nome completo vai redirecionar pra parte do id -->
+                            <label for="fullname">nome completo</label>
+                            <!-- lembrando q o placeholder serve pra ficar um texto/frase indicativo dentro da caixa oq e pra fazer  -->
+                            <input 
+                                id="fullname" 
+                                type="text" 
+                                placeholder="Qual nome da criança"
+                                
+                                name="fullname">
+                                <!-- importante colocar o name pra indetificar e nomer os dados que serao enviados -->
+                                
+                        </div>
 
-Ao se referir a Lorem ipsum, diferentes expressões são usadas, nomeadamente texto de preenchimento , texto fictício , texto cego ou texto do espaço reservado: em suma, seu significado também pode ser zero, mas sua utilidade é tão clara quanto ao longo dos séculos e resiste às versões irônicas e modernas que vieram com a chegada da web.</div>
+
+                        <div class="input-wrapper"> 
+                            <!-- type date e pra colocar a data  -->
+                            <label for="birth">data de nascimento</label>
+                            <input 
+                                id="birth" 
+                                type="date"
+                                name="birth"
+                            >
+                        </div>
+
+
+                        <div class="select-wrapper">
+                            <label for="gender">Sexo</label>
+                            <select type="text"name="gender" id="gender">
+                                <!-- DEFININDO AS OPÇAO DO SELECT -->
+                                <option value="female">Feminino</option>
+                                <option value="male">Masculino</option>
+                                <option value="na">Prefiro não responder</option>
+
+                            </select>
+                            <!-- so pra lembra o value serve para definir um valor inicial ou um dado específico para elementos de formulário como <input>, <option>, <button>, entre outros, sendo crucial para enviar informações ao servidor quando um formulário é submetido -->
+                        
+                        
+
+                        </div>
+
+                        <div class="textarea-wrapper">
+                            <!-- definindo a parte de descriaçao medica se tem alguma coisa alergia/doença -->
+                            <label for="medical-info">informacão medica</label>
+                            <textarea name="medical-info" id="medical-info" cols="30" rows="10"
+                            placeholder="a crianca tem alguma prescriacao medica"></textarea>
+                          
+                        </div>
+
+                        <div class="droparea-wrapper">
+                            <!-- criando a parte de escolher arquivo -->
+                            <input type="file" id="birth-file" name="birth-file">
+                            <img src="icones/iconessecindarios/cloud-upload.png" alt="">
+                            <p>clique aqui para <br>
+                                selecionar os arquivos
+                            </p>
+                        </div>
+                   
+                    </fieldset>
+                </form>
+
+            </div>
         </main>
 
         <aside>
-            <div class="aside-container">Lorem ipsum dolor sit amet . Os operadores gráficos e tipográficos sabem disso bem, na realidade, todas as profissões que lidam com o universo da comunicação têm um relacionamento estável com essas palavras, mas o que é? Lorem ipsum é um texto fofo sem qualquer sentido. Qual meu IP
-</div>
+            <div class="aside-container">
+                <header>
+                    <!-- criando a parte de estrela do amanha -->
+                    <img src="icones/foto/Frame 48095956.svg" alt="">
+                    <h2>Porque cada momento de <span>aprendizado</span> conta</h2>
+                    <p>Inscreva seu filho em nossa escola e veja-o florescer em um ambiente acolhedor, seguro e estimulante.</p>
+                </header>
+                <img src="icones/foto/Illustration.svg" alt="ilustracao de uma professora">
+            </div>
         </aside>
+
+
     </div> 
     
     

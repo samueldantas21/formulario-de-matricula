@@ -23,6 +23,19 @@ main{
         margin-left: auto;
     }
 
+    & .back{
+        /* mechendo na setinha/deixa a setinha e o nome um do lado do outro */
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 1.5rem;
+    }
+    & h1{
+        /* definindo o h1 da main  */
+        font: 600 1rem/1.25 var(--font-family); 
+        margin-bottom: 0.5rem;
+    }
+
 }
 aside{
     /* aqui tou definindo  aside da tela */
@@ -33,7 +46,25 @@ aside{
     & .aside-container {
           /* definindo a largura maxima do aside-container */
         max-width: 33rem;
+
+        /* pegando a segunda img do aside container */
+         & > img{
+        margin-top: 2rem;
+    }
         
     }
+    
+   
+   
+    & h2{
+        /* estilizando o h2 do aside */
+        font: 600 2.5rem/1.25 var(--font-family);
+        margin-bottom: .5rem;
 
+        /* botando a cor,da pra colocar o span so dentro do aside q ja funciona */
+        & span{
+        color: var(--stroke-highlight);
+        }
+    }
+    
 }
