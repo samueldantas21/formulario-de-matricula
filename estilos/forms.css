@@ -17,3 +17,7 @@ legend{
     font:600 1rem/1.25 var(--font-family);
     margin-bottom: 1.5rem;
 }
+/* pra ver um fildset anterio ao outro */
+fieldset +fieldset{
+    margin-top: 3rem;
+}

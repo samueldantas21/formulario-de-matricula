@@ -66,3 +66,23 @@ select{
     background: url(../../icones/iconessecindarios/arrow-down-01.png  )no-repeat
     calc(100% - 1rem);
 }
+/* quando tiver um flex dentro do address vai atribuir o gap */
+.address .flex{
+    gap: 1.25rem;
+
+}
+
+/* pegando todo disble q estiver dentro do input wrapper */
+.input-wrapper:has([disabled]){
+    /* dando uma opcidade do disable */
+    opacity: .5;
+}
+input
+{
+    & [disabled]{
+        background-color: var(--surface-disabled);
+        border: 1px solid var(--stroke-default);
+
+        color: var(--text-primary);
+    }
+}
