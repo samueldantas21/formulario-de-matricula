@@ -34,6 +34,7 @@
                 <!--O method="post" serve para enviar dados de um formulário para o servidor de forma mais segura e sem aparecer na URL. -->
                 <form method="post" enctype="multipart/form-data">
                     <fieldset class="child-info">
+                        <!-- criando a parte de informacao da crianca -->
                         <legend>informacão da criança</legend>
 
 
@@ -109,6 +110,7 @@
 
 
                     <fieldset class="address">
+                        <!-- criando a parte de esdereco -->
                         <legend>Endereço residencial</legend>
 
                         <div class="input-wrapper">
@@ -149,6 +151,35 @@
                             </div>
 
                         </div>
+                    </fieldset>
+                    
+                    <fieldset class="gardian">
+                        <!-- criando a parte de contato para responsavel -->
+                        <legend>Informações do responsável</legend>
+
+                        <div class="input-wrapper">
+                            <label for="gardian">nome do responsável</label>
+                            <input type="text" id="gardian" name=""gardian>
+                            <small>Principal responsável legal e contato de emergência</small>
+                            <!-- small serve pra marca texto q tenha inportancia -->
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="phone">telefone</label>
+                            <input type="tel" name="phone" id="phone"
+                            placeholder="(10) 9 8765-4321">
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="mail">Email</label>
+                            <input type="email" id="mail" name="mail" required>
+                            <!-- botando o iconezinho de atencao -->
+                            <div class="erro">
+                                <img src="icones/iconessecindarios/alert-circle.png" alt="">
+                                <span>Insira um e-mail válido</span>
+                            </div>
+                        </div>
+
+
                     </fieldset>
                 </form>
 
