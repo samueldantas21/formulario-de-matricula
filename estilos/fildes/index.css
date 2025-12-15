@@ -1,0 +1,65 @@
+
+/* definindo os intens abaixo como se fosse definindo as varias veis no global  */
+input,textarea,select{
+    /* appearance tirando as setinhas q estava dentro do select */
+    appearance: none;
+    border-radius: .5rem;
+    width: 100%;
+    border: 1px solid var(--stroke-default);
+
+    padding: .75rem 1rem;
+
+    font: var(--text);
+}
+/* definindo todos os label */
+label{
+    font: var(--text-sm);
+    color: var( --text-secondary);
+
+    /* botando o block pq por padrao ele e inline,e pra colocar o margi-block tem q definir pq se nao,nao aceita */
+    display: block;
+    margin-block: .25rem;
+
+}
+
+/* aplicando pra quando clicar em cima focar aparecer a cor e uma borda  */
+
+input:focus,
+select:focus,
+textarea:focus{
+    /* outline serve pra fazer tipo um contorno */
+    outline: .25rem solid var(--surface-secondary);
+    border: .125rem solid var(--stroke-highlight);
+    /* como se fosse um hack pra criar borda em alguns navegadores q nao funciona */
+    outline-offset: .1px;
+
+}
+/* todo input q tiver o tipo date vai se modificado */
+input[type="date"]{
+    position: relative;
+    /* escondendo o calendario q fica no canto,pra so esconder mas continuar com a mesma funcionalidade */
+    &::-webkit-calendar-picker-indicator{
+        opacity: 0;
+    }
+    &::before{
+        /* se lembra q na url quando mas pra traz o arquivo mas tem q botar os ../ pra encontra  fora do arquivo q vc esta*/
+        content: "";
+        position: absolute;
+        background: url(../../icones/iconessecindarios/calendar-03.png) 
+        center/contain;
+        right: 1rem;
+        width: 1.25rem;
+        height: 1.25rem;
+        
+        /* centralizadno a img  */
+        /* o top 50% vai deixa ele no top de 50% da caixa  */
+        /* p transform translatey ta jogando ele pra o meio do 50% do top,mais ou menos pegando a metade do cara e deixando mas pra cima */
+        top: 50%;
+        transform: translateY(-50%);
+    }
+}
+select{
+    /* colocando a setinha, no-repeat pra nao repetir a img e o calc pra fazer tipo um calculo botando a setinha no final com os 100% e fazendo a subtracao - 1rem pra recuar 16px */
+    background: url(../../icones/iconessecindarios/arrow-down-01.png  )no-repeat
+    calc(100% - 1rem);
+}
