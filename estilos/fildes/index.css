@@ -85,4 +85,35 @@ input
 
         color: var(--text-primary);
     }
+
+    &:invalid {
+        /* definindo a cor pra quando nao tiver email ou tiver colocado errado */
+        border: 0.125rem solid var( --semantic-erro);
+    }
+    /* tenha um small dentro do input */
+    & + small{
+        font: var(--text-sm);
+        color: #78716C;
+
+        /* pra definir um espacamento */
+        display: inline-block;
+        margin-top: .25rem;
+    }
+    /* pegando o irmao do required o erro e aplicando um display flex pra ficar centralizado */
+    &[required] + .erro{
+        display: flex;
+        align-items: center;
+        gap: .25rem;
+
+        font: var(--text-sm);
+        color: var(--semantic-erro);
+
+        margin-top: .25rem;
+    }
+
+    /* serve pra tira o aviso q esta aparecendo */
+    /* not focus e pra ficar aparecendo quando tiver em foco   */
+    &:not(:focus):valid +.erro {
+        display: none;
+    }
 }
