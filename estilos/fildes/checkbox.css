@@ -1,0 +1,47 @@
+.terms-wrapper{
+    margin-top: 3rem;
+    display: flex;
+    gap: .75rem;
+    
+    /*  deixando como se fosse na primeria linha */
+    align-items: flex-start;
+
+    & strong{
+        font-weight: 500;
+        color: var(--text-highlight);
+    }
+}
+
+.checkbox-wrapper{
+    position: relative;
+
+    /* aqui e pra quando clicar em qualquer canto do nomes ele marca  */
+    & [type="checkbox"]{
+      
+          all: unset;
+          position: absolute;
+          inset: 0;
+
+    }
+
+    .checkbox-image{
+        /* definindo o tamanho do quadrado */
+      
+        flex: 0 0 1.5rem ;
+        height: 1.5rem;
+        background-image: url(../../icones/iconessecindarios/checkbox-defalt.svg);
+    }
+
+    /* pra quando passa o mause em cima fica laranga nas borda,obs ele vai deixa focado */
+    &:hover  &:focus-within{
+        .checkbox-image{
+            background-image: url(../../icones/iconessecindarios/checkbox-hover.svg);
+        }
+    }
+       
+     
+    &:has(:checked) .checkbox-image{
+
+        background-image: url(../../icones/iconessecindarios/box.svg);
+    }
+}
