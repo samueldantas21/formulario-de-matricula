@@ -1,0 +1,75 @@
+
+/* pra quando tiver um label segido um radio-wrapper da uma margin top */
+label +.radio-wrapper{
+    margin-top: 1rem;
+}
+
+
+.radio-wrapper{
+    display: grid;
+    /* serve pra q ele se encaixe altomaticamente mas estou definindo o tamanho minimo e o maximo  das img */
+    grid-template-columns: repeat(auto-fit, minmax(7.5rem,1fr));
+    gap: 1rem
+    ;
+    
+}
+
+.radio-inner{
+
+
+    border: 1px solid var(--stroke-default);
+
+    /* alinhando as img */
+    display: grid;
+    justify-items: center;
+    gap: .5rem;
+
+
+    padding: 2rem .5rem .5rem;
+
+    position: relative;
+    /* serve pra tira as configuracos dos inputs */
+    /* sempre lembra q o & e pra representas o pai */
+    & input,
+    & input:focus,
+    & input:hover{
+        all: unset;
+        /* deixando por cima pra ficar funcionao o botao completo */
+        position: absolute;
+        inset: 0;
+    }
+
+    .radio-image{
+        /* colocando o simbolo de aperta  */
+        background-image: url(../../icones/radio-defalt.svg);
+        width: 1.5rem;
+        height: 1.5rem;
+        /* deixando ela mas no cantinho */
+        position: absolute;
+        top: .5rem;
+        left: .5rem;
+    }
+
+    /* botando cor quando clicar focado */
+    &:hover,&:focus-within{
+        border: 1px solid var(--stroke-highlight);
+
+        /* defenindo o segundo estagio da bolinha  pra quando passa o mause em cima aparecer a cor*/
+        & .radio-image{
+            background-image: url(../../icones/radio-hover.svg);
+        }
+    }
+
+    /* agora pra quando for clicado ele fica marcado com o vzinhio */
+    /* lembra q o & e pra pegar do pai q o radio-image pra avisar q ta dentro dele */
+    &:has(:checked){
+
+        border: 2px solid var(--stroke-highlight);
+
+        & .radio-image {
+            background-image: url(../../icones/foto/radio-circle.svg);
+        }
+    }
+
+   
+}
