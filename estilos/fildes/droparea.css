@@ -1,6 +1,7 @@
 /* estilizando a parte de textarea */
 .dropzone{
-    border: 1px dashed var(--stroke-default);
+    border: 2px transparent;
+    outline: 1px dashed var(--stroke-default);
     border-radius: .25rem;
 
     display: grid;
@@ -26,10 +27,10 @@
     }
     /* o has e pra se o input tiver em foco ele aplicar as coisas abaixo em cada input q vc passa o mause */
     &:hover,&:has(input:focus){
-        
+        outline-width:0 ;
         border-color: var(--stroke-highlight);
         /* pra quadno clicar fazer tipo uma elevacao */
-        border-width: 2px;
+       
         background-color: var(--surface-secondary);
 
         & p {

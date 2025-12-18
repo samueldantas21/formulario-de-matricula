@@ -4,7 +4,8 @@ input,textarea,select{
     appearance: none;
     border-radius: .5rem;
     width: 100%;
-    border: 1px solid var(--stroke-default);
+    border: 2px solid transparent;
+    outline: 1px solid var(--stroke-default);
 
     padding: .75rem 1rem;
 
@@ -31,7 +32,7 @@ input[type="date"]:focus-within
 {
     /* outline serve pra fazer tipo um contorno */
     outline: .25rem solid var(--surface-secondary);
-    border: .125rem solid var(--stroke-highlight);
+    border-color:  var(--stroke-highlight);
     /* como se fosse um hack pra criar borda em alguns navegadores q nao funciona */
     outline-offset: .1px;
 
